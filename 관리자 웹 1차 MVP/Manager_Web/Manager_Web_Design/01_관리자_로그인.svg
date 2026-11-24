@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xlink="http://www.w3.org/1999/xlink" baseProfile="full" height="900" version="1.1" viewBox="0 0 1440 900" width="1440">
+  <defs/>
+  <rect fill="#0b1220" height="900" width="1440" x="0" y="0"/>
+  <rect fill="#15243a" height="525" rx="12" ry="12" stroke="#223850" stroke-width="1" width="460" x="490" y="180"/>
+  <text fill="#eaf2ff" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="28" font-weight="700" x="525" y="240">Synapse 관리자 로그인</text>
+  <text fill="#9db0c9" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="400" x="525" y="276">관리자 권한으로 처리 로그와 모델 정보를 조회합니다.</text>
+  <text fill="#eaf2ff" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="15" font-weight="400" x="525" y="335">아이디</text>
+  <rect fill="#1b2d47" height="42" rx="7" ry="7" stroke="#3d526b" stroke-width="1" width="390" x="525" y="350"/>
+  <text fill="#9db0c9" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="400" x="538" y="377">admin</text>
+  <text fill="#eaf2ff" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="15" font-weight="400" x="525" y="427">비밀번호</text>
+  <rect fill="#1b2d47" height="42" rx="7" ry="7" stroke="#3d526b" stroke-width="1" width="390" x="525" y="442"/>
+  <text fill="#9db0c9" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="400" x="538" y="469">••••••••</text>
+  <rect fill="#2467d6" height="48" rx="7" ry="7" stroke="#2467d6" stroke-width="1" width="390" x="525" y="525"/>
+  <text fill="#eaf2ff" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="400" text-anchor="middle" x="720.0" y="554.0">로그인</text>
+  <text fill="#9db0c9" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="400" x="525" y="617">시연 계정: admin / demo1234</text>
+  <text fill="#9db0c9" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="400" x="525" y="641">실제 서버 인증이 아닌 화면 데모입니다.</text>
+</svg>
