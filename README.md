@@ -1,1 +1,0 @@
-# synapse-admin-web
