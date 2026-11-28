@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="564" height="581" viewBox="0 0 564 581" role="img" aria-labelledby="title">
+  <title id="title">쓰윽 일정관리 앱 아이콘</title>
+  <rect id="backdrop" width="564" height="581" fill="#e4e4e5"/>
+  <rect id="calendar-page" width="564" height="581" rx="113" fill="#fff"/>
+  <g id="binding" fill="#39037e">
+    <path d="M162 0h36v54a18 18 0 0 1-36 0Z"/>
+    <path d="M366 0h36.5v54a18.25 18.25 0 0 1-36.5 0Z"/>
+  </g>
+  <g id="ribbon">
+    <g id="folds" fill="#8c86fd">
+      <path d="M132 162h55c10 0 17 5 21 15l37 79-52 66h-3c-8 0-13-5-17-13l-40-83Z"/>
+      <path d="M283 162h59c10 0 17 5 21 15l39 84H287Z"/>
+    </g>
+    <g id="front" fill="#39037e">
+      <path d="M31 322q0-3 2-7l76-138q8-15 25-15h52q5 0 8 2l-79 142q-8 16-25 16Z"/>
+      <path d="M184 321l80-143q8-16 26-16h51q5 0 8 2l-85 142q-8 16-24 16h-47q-6 0-9-1Z"/>
+      <path d="M291 259h190c29 0 52.5 24 52.5 54v63c0 17-9 29-24 38l-62 34V341c0-12-7-19-18-19h-85c-15 0-26-8-33-21Z"/>
+    </g>
+  </g>
+</svg>
