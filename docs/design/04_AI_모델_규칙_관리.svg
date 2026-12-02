@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xlink="http://www.w3.org/1999/xlink" baseProfile="full" height="900" version="1.1" viewBox="0 0 1440 900" width="1440">
+  <defs/>
+  <rect fill="#0b1220" height="900" width="1440" x="0" y="0"/>
+  <rect fill="#111d30" height="900" rx="0" ry="0" stroke="none" stroke-width="1" width="225" x="0" y="0"/>
+  <text fill="#eaf2ff" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="25" font-weight="700" x="24" y="52">AI SCHEDULE</text>
+  <text fill="#9db0c9" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="400" x="24" y="80">ADMIN · MVP</text>
+  <text fill="#eaf2ff" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16" font-weight="400" x="30" y="148">로그 확인</text>
+  <rect fill="#1b2d47" height="49" rx="8" ry="8" stroke="none" stroke-width="1" width="195" x="15" y="175"/>
+  <text fill="#eaf2ff" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="16" font-weight="400" x="30" y="206">AI 모델·규칙 관리</text>
+  <text fill="#eaf2ff" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="31" font-weight="700" x="260" y="62">AI 모델·규칙 관리</text>
+  <text fill="#9db0c9" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="15" font-weight="400" x="260" y="92">적용 모델 버전·규칙·평가 요약 조회 · 예시 데이터</text>
+  <text fill="#9db0c9" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="400" x="1195" y="60">관리자 · admin</text>
+  <rect fill="#1b2d47" height="40" rx="7" ry="7" stroke="#3d526b" stroke-width="1" width="100" x="1313" y="31"/>
+  <text fill="#eaf2ff" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="400" text-anchor="middle" x="1363.0" y="56.0">로그아웃</text>
+  <rect fill="#15243a" height="236" rx="12" ry="12" stroke="#223850" stroke-width="1" width="1150" x="260" y="125"/>
+  <text fill="#eaf2ff" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="23" font-weight="700" x="285" y="165">적용 AI 분석 정보</text>
+  <text fill="#9db0c9" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="400" x="285" y="189">현재 분석 방식·버전 · 예시 데이터</text>
+  <rect fill="#1b2d47" height="42" rx="7" ry="7" stroke="#3d526b" stroke-width="1" width="112" x="1270" y="144"/>
+  <text fill="#eaf2ff" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="400" text-anchor="middle" x="1326.0" y="170.0">새로고침</text>
+  <rect fill="#15243a" height="105" rx="12" ry="12" stroke="#223850" stroke-width="1" width="348" x="285" y="210"/>
+  <text fill="#9db0c9" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="400" x="305" y="244">분석 방식</text>
+  <text fill="#eaf2ff" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="23" font-weight="700" x="305" y="285">규칙 기반 (예시)</text>
+  <rect fill="#15243a" height="105" rx="12" ry="12" stroke="#223850" stroke-width="1" width="348" x="654" y="210"/>
+  <text fill="#9db0c9" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="400" x="674" y="244">현재 버전</text>
+  <text fill="#eaf2ff" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="23" font-weight="700" x="674" y="285">rule-v1</text>
+  <rect fill="#15243a" height="105" rx="12" ry="12" stroke="#223850" stroke-width="1" width="348" x="1023" y="210"/>
+  <text fill="#9db0c9" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="400" x="1043" y="244">적용 상태</text>
+  <text fill="#6ce1b0" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="23" font-weight="700" x="1043" y="285">시연용 표시</text>
+  <text fill="#9db0c9" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="400" x="285" y="342">※ 실제 모델·버전은 AI 담당과 확인 후 표시해야 합니다.</text>
+  <rect fill="#15243a" height="192" rx="12" ry="12" stroke="#223850" stroke-width="1" width="1150" x="260" y="378"/>
+  <text fill="#eaf2ff" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="23" font-weight="700" x="285" y="420">분석 규칙 목록 · 상세</text>
+  <text fill="#b9cbea" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="700" x="293" y="466">규칙 ID</text>
+  <text fill="#b9cbea" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="700" x="438" y="466">이름</text>
+  <text fill="#b9cbea" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="700" x="728" y="466">분류</text>
+  <text fill="#b9cbea" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="700" x="868" y="466">상태</text>
+  <text fill="#b9cbea" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="700" x="1008" y="466">버전</text>
+  <text fill="#b9cbea" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="700" x="1183" y="466">상세</text>
+  <line stroke="#30435b" x1="281" x2="1381" y1="482" y2="482"/>
+  <text fill="#eaf2ff" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="400" x="293" y="508.0">RULE-001</text>
+  <text fill="#eaf2ff" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="400" x="438" y="508.0">시간 표현 탐지</text>
+  <text fill="#eaf2ff" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="400" x="728" y="508.0">time</text>
+  <text fill="#eaf2ff" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="400" x="868" y="508.0">활성</text>
+  <text fill="#eaf2ff" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="400" x="1008" y="508.0">rule-v1</text>
+  <rect fill="#1b2d47" height="32" rx="7" ry="7" stroke="#3d526b" stroke-width="1" width="85" x="1183" y="490"/>
+  <text fill="#eaf2ff" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="400" text-anchor="middle" x="1225.5" y="511.0">상세 보기</text>
+  <line stroke="#30435b" x1="281" x2="1381" y1="524" y2="524"/>
+  <text fill="#eaf2ff" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="400" x="293" y="550.0">RULE-002</text>
+  <text fill="#eaf2ff" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="400" x="438" y="550.0">날짜 표현 탐지</text>
+  <text fill="#eaf2ff" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="400" x="728" y="550.0">date</text>
+  <text fill="#eaf2ff" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="400" x="868" y="550.0">활성</text>
+  <text fill="#eaf2ff" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="400" x="1008" y="550.0">rule-v1</text>
+  <rect fill="#1b2d47" height="32" rx="7" ry="7" stroke="#3d526b" stroke-width="1" width="85" x="1183" y="532"/>
+  <text fill="#eaf2ff" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="400" text-anchor="middle" x="1225.5" y="553.0">상세 보기</text>
+  <line stroke="#30435b" x1="281" x2="1381" y1="566" y2="566"/>
+  <rect fill="#15243a" height="238" rx="12" ry="12" stroke="#223850" stroke-width="1" width="1150" x="260" y="586"/>
+  <text fill="#eaf2ff" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="23" font-weight="700" x="285" y="626">모델 평가 결과 요약</text>
+  <text fill="#9db0c9" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="400" x="285" y="651">유형별 F1 / 추출 정확도 / 평가 기준</text>
+  <rect fill="#1b2d47" height="42" rx="7" ry="7" stroke="#3d526b" stroke-width="1" width="195" x="1190" y="605"/>
+  <text fill="#eaf2ff" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="400" text-anchor="middle" x="1287.5" y="631.0">평가 결과 새로고침</text>
+  <rect fill="#15243a" height="95" rx="12" ry="12" stroke="#223850" stroke-width="1" width="348" x="285" y="667"/>
+  <text fill="#9db0c9" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="400" x="303" y="698">Macro F1</text>
+  <text fill="#eaf2ff" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="23" font-weight="700" x="303" y="739">미측정</text>
+  <rect fill="#15243a" height="95" rx="12" ry="12" stroke="#223850" stroke-width="1" width="348" x="654" y="667"/>
+  <text fill="#9db0c9" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="400" x="672" y="698">일정 분류 F1</text>
+  <text fill="#eaf2ff" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="23" font-weight="700" x="672" y="739">미측정</text>
+  <rect fill="#15243a" height="95" rx="12" ry="12" stroke="#223850" stroke-width="1" width="348" x="1023" y="667"/>
+  <text fill="#9db0c9" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="14" font-weight="400" x="1041" y="698">일정 추출 정확도</text>
+  <text fill="#eaf2ff" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="23" font-weight="700" x="1041" y="739">미측정</text>
+  <text fill="#9db0c9" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="13" font-weight="400" x="285" y="796">모델 버전: 미확정 · 평가 데이터셋: 미확정 · 평가 일시: 미확정</text>
+  <text fill="#9db0c9" font-family="Malgun Gothic, Noto Sans CJK KR, sans-serif" font-size="12" font-weight="400" x="260" y="865">Synapse P-실무프로젝트 · HTML/CSS/JavaScript 시연용 초안 · 실제 API, DB, 관리자 인증 미연동</text>
+</svg>
