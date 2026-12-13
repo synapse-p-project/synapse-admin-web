@@ -1,10 +1,10 @@
 # SSWEEK — 관리자 웹 (synapse-admin-web)
 
 분석 로그와 AI 모델·규칙 정보를 조회하는 **읽기 전용 관리자 화면**입니다.
-빌드 도구 없이 HTML/CSS/JS 3개 파일로 동작하며, API는 `synapse-backend`(Express)를 사용합니다.
+빌드 도구 없이 HTML, CSS, JavaScript와 로고 파일로 동작하며, API는 `synapse-backend`(Express)를 사용합니다.
 
 ```
-admin-web/          배포 대상 (index.html, script.js, style.css)
+admin-web/          배포 대상 (index.html, script.js, style.css, assets/)
 tools/dev_server.py 로컬 확인용 서버 (정적 파일 + /api 프록시)
 docs/design/        화면 디자인 목업(SVG) — 배포 대상 아님
 ```
@@ -35,7 +35,7 @@ $env:ADMIN_API_ORIGIN="http://127.0.0.1:4000"; python tools/dev_server.py
 
 ## AWS 배포 (S3 + CloudFront)
 
-1. `admin-web/` 안의 파일 3개를 S3 버킷에 업로드합니다 (빌드 과정 없음).
+1. `admin-web/` 안의 파일과 `assets/` 폴더를 경로 구조 그대로 S3 버킷에 업로드합니다 (빌드 과정 없음).
 2. CloudFront 배포를 만들고 동작(behavior)을 둘로 나눕니다.
    - 기본(`*`) → S3 오리진
    - `/api/*` → 백엔드 오리진(ALB/EC2 등), 캐시 비활성화, `Authorization` 헤더 전달
